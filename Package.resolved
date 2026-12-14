@@ -1,5 +1,5 @@
 {
-  "originHash" : "83f71160d9bfd94b95a31ba69e76f8ba93fcaa87d1df005ed791e1ae3229d93e",
+  "originHash" : "cd6851ae77d2b7c4a0aa054d55761f85e28a8e1c7bb285d98584bfaa496d9f9e",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -69,7 +69,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/open-meteo/om-file-format.git",
       "state" : {
-        "revision" : "3ea30afc395c7de4023e856e365dff77429c8fb6"
+        "revision" : "86964806b0f6d3de94e81577bc3c7dc8878bc188"
       }
     },
     {
